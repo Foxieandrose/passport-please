@@ -16,8 +16,8 @@ Potem otwórz `http://localhost:8000`.
 
 ## Co jest w grze
 
-- **Podróżny.** Siedem postaci z różnym statusem (ESTA, B-2, B-1, F-1, J-1, zielona karta oraz Meksykanka z wizą B1/B2, z którą oficer rozmawia po hiszpańsku). Cztery typy oficera, wskaźnik wpuszczenia, secondary inspection, punkty i gwiazdki.
-- **Oficer.** Cztery rodzaje zmiany, 14 podróżnych z własnymi życiorysami, 18 pytań, biometria, rentgen bagażu, „Dociśnij”, decyzja ADMIT albo SECONDARY z powodem. Punkty ze zmian dają awans w stopniach CBP Office of Field Operations.
+- **Podróżny.** Dziewięć postaci z różnym statusem (ESTA, B-2, B-1, F-1, J-1, zielona karta, dwie trudniejsze historie z pułapkami oraz Meksykanka z wizą B1/B2, z którą oficer rozmawia po hiszpańsku). Pięć typów oficera, wskaźnik wpuszczenia, secondary inspection, punkty i gwiazdki.
+- **Oficer.** Pięć rodzajów zmiany, 22 podróżnych z własnymi życiorysami i paszportami swoich krajów, 19 pytań, biometria, rentgen bagażu, „Dociśnij”, decyzja ADMIT albo SECONDARY z powodem. Trudniejsze sprawy kryją się w dokumentach: przerobiona strefa MRZ, cudzy paszport, stempel z Kuby przy ESTA, bilet powrotny po ponad 90 dniach, ESTA wystawiona na inny paszport. Punkty ze zmian dają awans w stopniach CBP Office of Field Operations.
 - **Języki.** Rozmowy są po angielsku z polskim tłumaczeniem. Z podróżnymi z krajów hiszpańskojęzycznych oficer może przejść na hiszpański, a część z nich słabo zna angielski.
 - **Dźwięk.** Nagrane głosy postaci, odgłosy hali przylotów, pogłos pomieszczeń. W opcjach są suwaki głośności, tempa mowy i pogłosu oraz przełącznik akcentu postaci (brak albo lekki).
 - **Urządzenia.** Układ dopasowuje się do komputera, tabletu i telefonu, pionowo i poziomo.
