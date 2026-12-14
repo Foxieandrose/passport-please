@@ -17,9 +17,9 @@ Potem otwórz `http://localhost:8000`.
 ## Co jest w grze
 
 - **Podróżny.** Dziewięć postaci z różnym statusem (ESTA, B-2, B-1, F-1, J-1, zielona karta, dwie trudniejsze historie z pułapkami oraz Meksykanka z wizą B1/B2, z którą oficer rozmawia po hiszpańsku). Pięć typów oficera, wskaźnik wpuszczenia, secondary inspection, punkty i gwiazdki.
-- **Oficer.** Pięć rodzajów zmiany, 22 podróżnych z własnymi życiorysami i paszportami swoich krajów, 19 pytań, biometria, rentgen bagażu, „Dociśnij”, decyzja ADMIT albo SECONDARY z powodem. Trudniejsze sprawy kryją się w dokumentach: przerobiona strefa MRZ, cudzy paszport, stempel z Kuby przy ESTA, bilet powrotny po ponad 90 dniach, ESTA wystawiona na inny paszport. Punkty ze zmian dają awans w stopniach CBP Office of Field Operations.
+- **Oficer.** Pięć rodzajów zmiany, 22 podróżnych z własnymi życiorysami i paszportami swoich krajów. Po każdej odpowiedzi możesz dopytać o szczegóły, powiedzieć „nie wierzę” albo wytknąć sprzeczność z dokumentem lub z wcześniejszą odpowiedzią. Podróżni z problemem kłamią i da się ich na tym przyłapać. Oprócz typowych problemów jest 48 ręcznie napisanych spraw, w tym takie, które tylko wyglądają podejrzanie. Do tego biometria, rentgen bagażu, decyzja ADMIT albo SECONDARY z powodem oraz awans w stopniach CBP Office of Field Operations.
 - **Języki.** Rozmowy są po angielsku z polskim tłumaczeniem. Z podróżnymi z krajów hiszpańskojęzycznych oficer może przejść na hiszpański, a część z nich słabo zna angielski.
-- **Dźwięk.** Nagrane głosy postaci, odgłosy hali przylotów, pogłos pomieszczeń. W opcjach są suwaki głośności, tempa mowy i pogłosu oraz przełącznik akcentu postaci (brak albo lekki).
+- **Dźwięk.** Nagrane głosy postaci, które mówią po swojemu: z wahaniem, z nawykami z ojczystego języka, potocznie. Odgłosy hali przylotów, pogłos pomieszczeń. W opcjach są suwaki głośności, tempa mowy i pogłosu.
 - **Urządzenia.** Układ dopasowuje się do komputera, tabletu i telefonu, pionowo i poziomo.
 
 ## Pliki
@@ -33,7 +33,7 @@ Potem otwórz `http://localhost:8000`.
 
 ## Skąd pochodzi dźwięk
 
-Głosy zostały wygenerowane modelem Kokoro TTS (licencja Apache 2.0). Tło lotniska jest wygenerowane programowo. Czcionki Barlow, Barlow Condensed i B612 Mono pochodzą z Google Fonts.
+Głosy wygenerowano dwoma modelami mowy: Phonon 31m EN (Gradium, licencja Apache 2.0) dla podróżnych z krajów nieanglojęzycznych i polskich postaci oraz Supertonic 3 (Supertone, licencja OpenRAIL-M) dla oficerów, osób hiszpańskojęzycznych i rodzimych użytkowników angielskiego. Tło lotniska jest wygenerowane programowo. Czcionki Barlow, Barlow Condensed i B612 Mono pochodzą z Google Fonts.
 
 ## Zastrzeżenie
 
